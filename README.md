@@ -4,8 +4,6 @@
 
 > ⚠️ Dữ liệu hoàn toàn giả lập. Đây **không phải** hệ thống thật của Thế Giới Di Động và không liên kết với công ty.
 
-**Vai trò của tôi:** Business Analyst. [Ghi rõ phần bạn tự làm, ví dụ: đặc tả 9 chức năng, xây dựng ma trận phân quyền, thiết kế dashboard 3 cấp, phát triển prototype…]
-
 **Tài liệu đặc tả đầy đủ:** [docs/Nhom10.docx](docs/Nhom10.docx)
 
 ---
@@ -96,8 +94,6 @@ Prototype kiểm tra quyền ở **phía máy chủ**. API trả lỗi `403` khi
 7. **Đổi vai Cửa hàng trưởng:** gửi phiếu sự cố, yêu cầu cấp tài khoản cho nhân viên mới.
 
 Nút **Tua +5 phút** cho đồng hồ chạy nhanh, nút **Đặt lại demo** đưa mọi thứ về lúc đầu.
-
-<!-- Gợi ý: chèn 2–3 ảnh chụp màn hình (Giám sát, Dashboard trụ sở, Ma trận phân quyền) vào thư mục docs/images và tham chiếu ở đây. -->
 
 ## 8. Dữ liệu giả lập
 
